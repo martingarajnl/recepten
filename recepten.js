@@ -780,7 +780,7 @@ var GARAJ_DATA = {
         "snel"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "courgettepannenkoekjes.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Knapperige koekjes van geraspte courgette, wortel en feta, met een frisse yoghurtsaus met knoflook en dille. Snel klaar en zonder vlees.",
       "tijd": "± 25 min",
@@ -942,7 +942,7 @@ var GARAJ_DATA = {
         "comfortfood"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "cevapcici.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Sappige worstjes uit de Balkan met knoflook, in een zelfgebakken lepinja-broodje met ajvar van geroosterde paprika en aubergine. Begin een dag van tevoren: het gehakt moet een nacht trekken.",
       "tijd": "nacht vooraf; op de dag ± 3 uur, waarvan 1 uur werk",
@@ -1643,7 +1643,7 @@ var GARAJ_DATA = {
         "laag-traag"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "balkan-kippensoep.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Heldere, krachtige kippensoep zoals hij op de Balkan bij elke zondagse lunch op tafel staat: lang getrokken van kippendijen en soepgroente, gezeefd en afgemaakt met fijne vermicelli.",
       "tijd": "± 2,5 uur, waarvan 20 minuten werk",
@@ -1764,7 +1764,7 @@ var GARAJ_DATA = {
         "comfortfood"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "groentesoep.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Snelle, heldere soep van zeer fijn gesneden soepgroente in runderbouillon. In een half uur op tafel. De vermicelli kook ik apart, zodat de soep helder blijft.",
       "tijd": "± 30 min",
@@ -1873,7 +1873,7 @@ var GARAJ_DATA = {
         "comfortfood"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "geroosterde-paprikasoep.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Fluweelzachte soep van in de oven geroosterde paprika, tomaat, ui en knoflook met laurier en tijm. Het roosteren geeft een diepe, zoete smaak. Met een chilipeper erbij wordt hij lekker pittig.",
       "tijd": "± 50 min, waarvan 15 minuten werk",
