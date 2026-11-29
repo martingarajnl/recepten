@@ -961,18 +961,13 @@ var GARAJ_DATA = {
           "kop": "Ćevapčići",
           "items": [
             [
-              350,
+              500,
               "g",
-              "rundergehakt",
-              "liefst met een hoog vetpercentage"
+              "half-om-half gehakt",
+              "rund en varken, liefst met een hoog vetpercentage"
             ],
             [
-              150,
-              "g",
-              "lamsgehakt"
-            ],
-            [
-              4,
+              8,
               "",
               "tenen knoflook",
               "gekneusd"
@@ -980,7 +975,7 @@ var GARAJ_DATA = {
             [
               50,
               "ml",
-              "water"
+              "mineraalwater"
             ],
             [
               10,
@@ -988,9 +983,9 @@ var GARAJ_DATA = {
               "zout"
             ],
             [
-              5,
+              10,
               "g",
-              "zwarte peper"
+              "witte peper"
             ],
             [
               0.5,
@@ -1101,14 +1096,14 @@ var GARAJ_DATA = {
       "stappen": [
         {
           "kop": "Knoflookwater (dag vooraf)",
-          "tekst": "Kneus de knoflook en zet hem op in 50 ml kokend water. Laat het knoflookwater helemaal afkoelen."
+          "tekst": "Kneus de knoflook en zet hem op in 50 ml kokend mineraalwater. Laat het knoflookwater helemaal afkoelen."
         },
         {
           "kop": "Gehakt kneden",
           "tijd": "10 min",
           "timer": 10,
           "timerNaam": "Gehakt kneden",
-          "tekst": "Doe beide soorten gehakt in een kom met het zout, de peper en de baking soda. Giet het afgekoelde knoflookwater erbij en kneed alles 10 minuten met je handen. Lang kneden geeft de stevige, verende bite."
+          "tekst": "Doe het gehakt in een kom met het zout, de peper en de baking soda. Giet het afgekoelde knoflookwater erbij en kneed alles 10 minuten met je handen. Lang kneden geeft de stevige, verende bite."
         },
         {
           "kop": "Nacht laten trekken",
