@@ -1182,7 +1182,7 @@ var GARAJ_DATA = {
         "laag-traag"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "draadjesvlees.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Oudhollands draadjesvlees dat twee uur zachtjes stooft, met grove mosterd en een scheut Guinness voor een krachtige, volle saus. Je hele huis ruikt ernaar.",
       "tijd": "± 2,5 uur, waarvan 20 minuten werk",
@@ -1284,7 +1284,7 @@ var GARAJ_DATA = {
         "vegetarisch"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "griekse-pita.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Zachte, luchtige pita's met tijm, gebakken in een droge koekenpan. Perfect bij souvlaki, gyros, worstjes of gegrilde groente.",
       "tijd": "± 1 uur 15 min, waarvan 30 minuten werk",
@@ -1429,7 +1429,7 @@ var GARAJ_DATA = {
         "vooraf"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "fetamousse.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Luchtige, zoute mousse van geraspte feta en room. Heerlijk als topping op een salade of bij gebakken aardappeltjes.",
       "tijd": "± 10 min",
@@ -1503,7 +1503,7 @@ var GARAJ_DATA = {
         "barbecue"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "horiatiki.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "De bekendste salade van Griekenland: sappige tomaat, komkommer, paprika, rode ui, olijven en kappertjes met een blok feta, oregano en olijfolie. Het geheim zit in een dressing van honing en rodewijnazijn.",
       "tijd": "± 15 min",
@@ -1988,7 +1988,7 @@ var GARAJ_DATA = {
         "vooraf"
       ],
       "favoriet": false,
-      "foto": "",
+      "foto": "aardappelkroketjes.jpg",
       "toegevoegd": "2026-11-29",
       "intro": "Zelfgemaakte kroketjes van aardappelpuree met nootmuskaat, krokant gefrituurd in paneermeel. Feestelijk bij een stuk vlees, zoals varkenshaas of draadjesvlees.",
       "tijd": "± 1 uur 15 min",
