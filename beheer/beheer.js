@@ -96,6 +96,7 @@
           <label class="veld"><span>Webadres</span><input type="text" id="f-slug" value="${esc(r.slug)}" placeholder="wordt automatisch gemaakt"><small>garaj.nl/recept/<b id="slugVoorbeeld">${esc(r.slug || "…")}</b>/</small></label>
           <label class="veld"><span>Gang</span><select id="f-gang">${g.map(x => `<option value="${esc(x.id)}" ${x.id === r.gang ? "selected" : ""}>${esc(x.naam)}</option>`).join("")}</select></label>
           <label class="veld"><span>Toegevoegd op</span><input type="date" id="f-toegevoegd" value="${esc(r.toegevoegd || "")}"><small>Label Nieuw staat er 60 dagen</small></label>
+          <label class="veld"><span>Keuken</span><input type="text" id="f-keuken" value="${esc(r.keuken || "")}" placeholder="Bijv. Grieks of Nederlands"><small>Helpt Google het recept te tonen</small></label>
         </div>
         <div class="veld"><span>Collecties (labels)</span>
           <div class="vinkjes" id="labels">${Object.entries(data.LABELS).map(([k, v]) => `<label><input type="checkbox" name="label" value="${esc(k)}" ${(r.labels || []).includes(k) ? "checked" : ""}>${esc(v)}</label>`).join("")}</div>
@@ -179,6 +180,7 @@
     r.slug = B.slugify(v("f-slug") || r.titel);
     r.gang = v("f-gang");
     r.toegevoegd = v("f-toegevoegd");
+    r.keuken = v("f-keuken").trim(); if (!r.keuken) delete r.keuken;
     r.labels = $$("[name=label]:checked").map(x => x.value);
     r.foto = v("f-foto");
     r.intro = v("f-intro").trim();
