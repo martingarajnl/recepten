@@ -13,7 +13,7 @@
    lekkerBij: slug van een ander recept, of vrije tekst
    ===================================================================== */
 var GARAJ_DATA = {
-  "versie": "2026-12-01.1",
+  "versie": "2026-12-01.2",
   "GANGEN": [
     {
       "id": "soep",
@@ -53,6 +53,7 @@ var GARAJ_DATA = {
       "slug": "griekse-witte-koolsalade",
       "titel": "Griekse witte koolsalade",
       "gang": "bijgerecht",
+      "keuken": "Grieks",
       "labels": [
         "vooraf",
         "barbecue",
@@ -146,6 +147,7 @@ var GARAJ_DATA = {
       "slug": "bolognesesaus",
       "titel": "Bolognesesaus",
       "gang": "hoofdgerecht",
+      "keuken": "Italiaans",
       "labels": [
         "comfortfood",
         "laag-traag"
@@ -251,6 +253,7 @@ var GARAJ_DATA = {
       "slug": "kip-paprikasch",
       "titel": "Garaj's kip-paprikasch",
       "gang": "hoofdgerecht",
+      "keuken": "Hongaars",
       "labels": [
         "comfortfood",
         "laag-traag"
@@ -383,6 +386,7 @@ var GARAJ_DATA = {
       "slug": "kip-boursin",
       "titel": "Kip boursin",
       "gang": "hoofdgerecht",
+      "keuken": "Nederlands",
       "labels": [
         "comfortfood",
         "laag-traag"
@@ -485,6 +489,7 @@ var GARAJ_DATA = {
       "slug": "servische-bonensoep",
       "titel": "Servische bonensoep",
       "gang": "soep",
+      "keuken": "Servisch",
       "labels": [
         "pittig",
         "comfortfood"
@@ -631,6 +636,7 @@ var GARAJ_DATA = {
       "slug": "grieks-knoflookbrood-fetadip",
       "titel": "Grieks knoflookbrood met pittige paprika-fetadip",
       "gang": "soep",
+      "keuken": "Grieks",
       "labels": [
         "pittig",
         "vegetarisch"
@@ -775,6 +781,7 @@ var GARAJ_DATA = {
       "slug": "courgettepannenkoekjes",
       "titel": "Courgettepannenkoekjes met knoflookyoghurt",
       "gang": "hoofdgerecht",
+      "keuken": "Grieks",
       "labels": [
         "vegetarisch",
         "snel"
@@ -936,6 +943,7 @@ var GARAJ_DATA = {
       "slug": "cevapcici",
       "titel": "Ćevapčići met lepinja en ajvar",
       "gang": "hoofdgerecht",
+      "keuken": "Balkan",
       "labels": [
         "barbecue",
         "vooraf",
@@ -1177,6 +1185,7 @@ var GARAJ_DATA = {
       "slug": "draadjesvlees",
       "titel": "Draadjesvlees met Guinness",
       "gang": "hoofdgerecht",
+      "keuken": "Nederlands",
       "labels": [
         "comfortfood",
         "laag-traag"
@@ -1280,6 +1289,7 @@ var GARAJ_DATA = {
       "slug": "griekse-pita",
       "titel": "Griekse pita uit de pan",
       "gang": "bijgerecht",
+      "keuken": "Grieks",
       "labels": [
         "vegetarisch"
       ],
@@ -1423,6 +1433,7 @@ var GARAJ_DATA = {
       "slug": "fetamousse",
       "titel": "Fetamousse",
       "gang": "bijgerecht",
+      "keuken": "Grieks",
       "labels": [
         "vegetarisch",
         "snel",
@@ -1497,6 +1508,7 @@ var GARAJ_DATA = {
       "slug": "horiatiki",
       "titel": "Griekse boerensalade (horiatiki)",
       "gang": "bijgerecht",
+      "keuken": "Grieks",
       "labels": [
         "vegetarisch",
         "snel",
@@ -1633,6 +1645,7 @@ var GARAJ_DATA = {
       "slug": "balkan-kippensoep",
       "titel": "Balkan kippensoep (domaća pileća supa)",
       "gang": "soep",
+      "keuken": "Balkan",
       "labels": [
         "comfortfood",
         "laag-traag"
@@ -1754,6 +1767,7 @@ var GARAJ_DATA = {
       "slug": "groentesoep",
       "titel": "Heldere groentesoep",
       "gang": "soep",
+      "keuken": "Nederlands",
       "labels": [
         "snel",
         "comfortfood"
@@ -1863,6 +1877,7 @@ var GARAJ_DATA = {
       "slug": "geroosterde-paprikasoep",
       "titel": "Geroosterde paprikasoep",
       "gang": "soep",
+      "keuken": "Mediterraan",
       "labels": [
         "vegetarisch",
         "comfortfood"
@@ -1983,6 +1998,7 @@ var GARAJ_DATA = {
       "slug": "aardappelkroketjes",
       "titel": "Aardappelkroketjes",
       "gang": "bijgerecht",
+      "keuken": "Nederlands",
       "labels": [
         "vegetarisch",
         "vooraf"

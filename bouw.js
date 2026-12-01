@@ -293,7 +293,7 @@
       "@context": "https://schema.org", "@type": "Recipe",
       name: r.titel, description: r.intro, image: [B.SITE + B.foto(r)], url: B.SITE + B.url(r),
       author: { "@type": "Organization", name: "GARAJ", url: B.SITE + "/" },
-      recipeCategory: B.gangVan(r.gang).kort, recipeCuisine: undefined,
+      recipeCategory: B.gangVan(r.gang).kort, recipeCuisine: r.keuken || undefined,
       keywords: (r.labels || []).map(l => D.LABELS[l]).filter(Boolean).join(", ") || undefined,
       recipeYield: B.portieTekst(r, r.porties),
       totalTime: B.isoDuur(r.tijd) || undefined,
