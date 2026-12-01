@@ -72,7 +72,7 @@ main { position: relative; }
 /* ---------- Hero ---------- */
 .hero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(24px, 5vw, 64px); align-items: center; padding-block: clamp(36px, 7vw, 90px) clamp(32px, 5vw, 60px); }
 .hero h1 { font-size: clamp(48px, 8.4vw, 112px); font-weight: 650; margin-top: 18px; letter-spacing: -.035em; line-height: .95; }
-.hero h1 .r { display: block; overflow: hidden; padding-bottom: .06em; }
+.hero h1 .r { display: block; overflow: hidden; padding-bottom: .2em; margin-bottom: -.14em; }
 .hero h1 .r > span { display: inline-block; }
 .hero .lead { margin-top: 24px; font-size: clamp(18px, 2vw, 21px); color: var(--rook); max-width: 36ch; }
 .knoppen { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
@@ -131,7 +131,8 @@ main { position: relative; }
 @media (max-width: 760px) { .uitgelicht { grid-template-columns: minmax(0, 1fr); border-top-left-radius: 64px; } .uitgelicht .bord-groot { max-width: 300px; justify-self: center; grid-row: 1; } }
 
 /* ---------- Collecties ---------- */
-.rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 1fr); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px; scrollbar-width: thin; }
+.rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(260px, 1fr); gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; overflow-y: hidden; padding-top: 6px; padding-bottom: 6px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+.rail::-webkit-scrollbar { display: none; }
 .collectie { scroll-snap-align: start; text-decoration: none; background: var(--linnen); border: 1px solid var(--lijn); border-radius: 22px 22px 22px 70px; padding: 22px 22px 26px; display: grid; gap: 16px; transition: transform .3s, border-color .3s; }
 .collectie:hover { transform: translateY(-4px); border-color: var(--tomaat); }
 .stapel { display: flex; height: 92px; padding-left: 8px; }
