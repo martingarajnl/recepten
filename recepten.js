@@ -13,7 +13,7 @@
    lekkerBij: slug van een ander recept, of vrije tekst
    ===================================================================== */
 var GARAJ_DATA = {
-  "versie": "2026-11-29.1000",
+  "versie": "2026-12-01.1",
   "GANGEN": [
     {
       "id": "soep",

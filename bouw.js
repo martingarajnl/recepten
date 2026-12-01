@@ -24,7 +24,7 @@
   const PIJL = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>`;
   const ZOEK = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>`;
   const TAS = `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1.3 11.1a2 2 0 0 1-2 1.9H8.3a2 2 0 0 1-2-1.9z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg>`;
-  const LOGO = `<svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 36 V20 A16 16 0 0 1 20 4 H36" fill="none" stroke="var(--tomaat)" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="24" r="6" fill="var(--inkt)"/></svg>`;
+  const LOGO = `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="M79.6 25.2 A38 38 0 1 0 82.9 69 L82.9 47" fill="none" stroke="var(--inkt)" stroke-width="13"/><circle cx="50" cy="50" r="7" fill="var(--tomaat)"/></svg>`;
 
   B.slugify = s => String(s || "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/'s\b/g, "s").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
   B.gangVan = id => D.GANGEN.find(g => g.id === id) || { id, naam: id, kort: id };
